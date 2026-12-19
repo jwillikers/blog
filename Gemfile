@@ -1,5 +1,7 @@
 source 'https://rubygems.org'
 
+# Liquid 4 requires bigdecimal without declaring it, and Ruby 3.4 no longer includes it as a default gem.
+gem 'bigdecimal'
 gem 'coderay'
 gem 'kramdown', '>= 2.3.0'
 gem 'jekyll'
