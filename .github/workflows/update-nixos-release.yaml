@@ -17,7 +17,7 @@ jobs:
       - uses: DeterminateSystems/nix-installer-action@v23
       - name: Update the NixOS release in flake.nix to the latest
         run: |
-          nix develop --command nu update-nixos-release.nu
+          nix run .#update-nixos-release
           if [[ -n $(git status --porcelain=2) ]]; then
             nix flake update
           fi
