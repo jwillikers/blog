@@ -19,7 +19,7 @@ stdenvNoCC.mkDerivation {
   installPhase = ''
     runHook preInstall
     mkdir --parents $out
-    mv _site $out/srv
+    cp --recursive _site $out/srv
     runHook postInstall
   '';
 }
