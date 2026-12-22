@@ -93,10 +93,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "1y5rf6g10xb9yp526j84ag7in0r2gx767ssmsij8dni8crpz38qm";
+      sha256 = "01wapw4nq0z6q4qyrk6cxps4gwrqpas3m5a37z2l9kmar0ijkb0w";
       type = "gem";
     };
-    version = "3.3.7";
+    version = "3.3.8";
   };
   em-websocket = {
     dependencies = [
@@ -138,10 +138,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "19k62rqyvcd8k1a4jxm8rjwsjlrzany0mpjrssaiv9ik5pzrw4k1";
+      sha256 = "0788dhywx17mp98vc03iyv928c4jbh5k19zcc70jqi4ipxckn4q3";
       type = "gem";
     };
-    version = "2.16.0";
+    version = "2.17.0";
   };
   faraday-net_http = {
     dependencies = [ "net-http" ];
@@ -621,10 +621,10 @@
     platforms = [ ];
     source = {
       remotes = [ "https://rubygems.org" ];
-      sha256 = "1vnm59i71nkf1gji0yrnw5f44ky0vw59qf4dr27bdlh391b3b85y";
+      sha256 = "1z64f52zhzik6n35f31lzmsacnx99nnaa9gks5p51rv7ys7ic0s4";
       type = "gem";
     };
-    version = "3.4.8";
+    version = "3.5.1";
   };
   rouge = {
     groups = [
